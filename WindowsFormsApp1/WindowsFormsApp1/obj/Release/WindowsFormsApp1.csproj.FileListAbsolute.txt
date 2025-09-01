@@ -1,0 +1,16 @@
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\bin\Release\WindowsFormsApp1.exe.config
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\bin\Release\WindowsFormsApp1.exe
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\bin\Release\WindowsFormsApp1.pdb
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.about.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.Bike.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.cus.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.dash.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.Form1.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.register.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.Rent.resources
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.exe
+C:\Users\Hp\Desktop\song\tharik sir class practical\Bike new project\WindowsFormsApp1\WindowsFormsApp1\obj\Release\WindowsFormsApp1.pdb
